@@ -17,8 +17,17 @@ regions and centers:
   (Pellerin et al., *NEJM* 2023; Wirth et al., *Mov Disord* 2023). In some
   cohorts it accounts for 10–60% of unsolved late-onset ataxias.
 - **EBV** was established in 2022 as a causally necessary factor for
-  multiple sclerosis (Bjornevik et al., *Science* 2022), reopening
-  questions about its role in other inflammatory CNS conditions.
+  multiple sclerosis (Bjornevik et al., *Science* 2022). In 2025 a
+  mechanism was described: EBV reprograms autoreactive B cells into
+  antigen-presenting cells that drive autoimmunity (Younis et al.,
+  *Sci Transl Med* 2025). Together these reopen questions about its
+  role in other inflammatory CNS conditions.
+- **Immune-mediated cerebellar ataxias** are a recognized category with
+  consensus criteria, and are not rare: in a prospective UK series of
+  320 patients with sporadic ataxia, 32% were immune-mediated (Mitoma
+  et al., *J Mov Disord* 2021). They are treatable, with better
+  prognosis when immunotherapy is started early, which makes a missed
+  diagnosis here costlier than most.
 - Adult-onset **leukoencephalopathies** with progressive corticospinal
   involvement (CSF1R-related, GFAP/Alexander adult-onset, hereditary
   spastic paraplegias with complicated features) have expanding
@@ -63,6 +72,13 @@ overlooked because it postdates standard training.
 └── LICENSE                   ← CC-BY 4.0
 ```
 
+Note on `HYPOTHESES/EBV-FGF14-silencing.md`: that document proposes
+epigenetic silencing of *FGF14* as the acquired mechanism. The current
+version of the hypothesis proposes an immune-mediated route instead,
+with epigenetic silencing retained only as a secondary possibility. The
+Zenodo record below carries the current version; the file in this
+repository has not yet been updated.
+
 ## What "atypical" means here
 
 This resource focuses on presentations that share one or more of these
@@ -99,8 +115,10 @@ See `CONTRIBUTING.md`.
 
 ## Citation
 
-If this resource is useful in your work, please cite the Zenodo DOI
-10.5281/zenodo.20431333 (all versions) or: https://zenodo.org/records/20434132
+If this resource is useful in your work, please cite the concept DOI,
+which always resolves to the most recent version:
+
+[10.5281/zenodo.20431333](https://doi.org/10.5281/zenodo.20431333)
 
 ## Acknowledgments
 
